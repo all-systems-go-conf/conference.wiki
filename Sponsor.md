@@ -1,4 +1,3 @@
-# Sponsorship
 ### Thank you for your interest in sponsoring All Systems Go! 
 
 By sponsoring ASG! you directly help to bring the community of developers and users together to discuss, present, plan, work on, and learn about topics that are important to modern Linux systems in general.
