@@ -7,12 +7,12 @@ All sponsorship funds raised will go towards conference organisation and other c
 
 |DESCRIPTION | DATE|	
 |---------------------------------------|:-----------------------:|		
-|End of early-bird registration | 30 June 2017 |
-|End of Call for Participation (CFP) | 1 Aug 2017 |
-|Schedule posted online | 15 Aug 2017 |
+|End of early-bird registration | TBA 2017 |
+|End of Call for Participation (CFP) | 7 Aug 2017 |
+|Schedule posted online | 4 Sept 2017 |
 |Registration _(coinciding with a Meetup at Kinvolk)_| Week of conf|
-|Conference days | 21-22 Oct 2017 |
-|Evening Event | 21 Oct 2017 |
+|Conference Days | 21-22 Oct 2017 |
+|Conference Party | 21 Oct 2017 |
 					
 
 ### Minimum goals
