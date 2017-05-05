@@ -25,4 +25,4 @@ The conference is currently organised by Chris Kuehl & Lexi Nadolski from [Kinvo
 
 ### [CFP](https://github.com/all-systems-go-conf/conference/wiki/CFP)
 ### [SPONSOR](https://github.com/all-systems-go-conf/conference/wiki/SPONSOR)
-### [REGISTER](https://github.com/all-systems-go-conf/conference/wiki/REGISTER)
+### [TICKETS](https://github.com/all-systems-go-conf/conference/wiki/TICKETS)
