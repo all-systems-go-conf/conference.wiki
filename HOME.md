@@ -23,6 +23,6 @@ The conference is currently organized by Chris Kuehl & Lexi Nadolski from [Kinvo
 |Conference party	                 | October 21              | 	 19:00 - 0:00  |
 |Day 2	 			  | October 22              | 	  9:30 - 18:00 |
 
-### [PARTICIPATE](https://github.com/all-systems-go-conf/conference/wiki/Home/_edit)
-### [SPONSOR](https://github.com/all-systems-go-conf/conference/wiki/Home/_edit)
-### [REGISTER](https://github.com/all-systems-go-conf/conference/wiki/Home/_edit)
+### [PARTICIPATE](https://github.com/all-systems-go-conf/conference/wiki/PARTICIPATE)
+### [SPONSOR](https://github.com/all-systems-go-conf/conference/wiki/SPONSOR)
+### [REGISTER](https://github.com/all-systems-go-conf/conference/wiki/REGISTER)
