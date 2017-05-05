@@ -1,5 +1,3 @@
-# CFP
-
 ## Important Dates
 
 * _CFP Opens:_ May 9, 2017
@@ -8,7 +6,7 @@
 * _Slides Deadline:_ September 25, 2017
 
 ## Topics
-ASG! wants to encourage and attract as broad an interest as possible from projects that are within its focus area while at the same time ensuring that we get submission and project involvement related to the following topics...
+_All Systems Go!_ wants to encourage and attract as broad an interest as possible from projects that are within its focus area while at the same time ensuring that we get submission and project involvement related to the following topics...
 
 |Topic                 |Examples                                | Confirmed topic rep(s)  |
 |----------------------|:--------------------------------------:|------------------------:|
@@ -25,4 +23,4 @@ _Note: We use the word “Topic” as “track” implies talks happening in the
 Topic are individuals and community members that have been invited to represent one or, in some cases, multiple topics. Topics can be represented by more than one representative.
 
 ### Responsibilities
-While we encourage all representatives to become active in the broader organisation of *All Systems Go!*, we understand that many are very busy. Therefore the core responsibilities are minimal; participate in the CFP and be present at the conference. All efforts beyond that are much welcome.
+While we encourage all representatives to become active in the broader organisation of _All Systems Go!_, we understand that many are very busy. Therefore the core responsibilities are minimal; participate in the CFP and be present at the conference. All efforts beyond that are much welcome.
