@@ -8,4 +8,4 @@ The core goals are as follows:
 
 The conference is currently organised by Chris Kuehl & Lexi Nadolski from [Kinvolk](https://kinvolk.io/), Lennart Poettering & Lars Karlitski from [Red Hat](https://www.redhat.com/en#), Henrike Wissing from [BISDN](https://www.bisdn.de/), and Daniel Mack  from [Nepos](http://nepos.io/). Kinvolk will handle contractual obligations and financial transactions.
 
-For all information regarding contractual obligations and financial transactions, please email [events@kinvolk.io].
+For all information regarding contractual obligations and financial transactions, please email events@kinvolk.io.
