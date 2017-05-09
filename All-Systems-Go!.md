@@ -19,7 +19,7 @@ For more information about this event, please [click here](https://github.com/al
 ### Tickets
 _All Systems Go!_ tickets will become available to the public soon.
 
-|Category |Price (EUR) includes tax |Dates |
+|CATEGORY |PRICE (EUR) includes tax |Dates |
 |---------------------------------------|:-----------------------:|:-------------------------:|
 |Community Early Registration |€ 28 |TBA |
 |Community Standard Registration |€ 36 |TBA |
