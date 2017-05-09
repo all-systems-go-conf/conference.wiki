@@ -8,12 +8,11 @@ For more information about this event, please visit our [about page](https://git
 
 ### Conference Schedule
 |DESCRIPTION |DATE |TIME |
-|---------------------------------------|:-----------------------:|:------------------:|
-|Early-Registration Event _(Meetup at Kinvolk)_ |20 Oct 2017 |TBA|
-|Day 1 <td rowspan=2> 21 Oct 2017 | 9:30 - 18:30
-|Social Event | 19:00 - 0:00
+|---------------------------------------|:-----------------------:|:------:|
+|Early-Registration Event _(Meetup at Kinvolk)_ |20 Oct 2017 | TBA |
+Day 1 <td rowspan='2'>21 Oct 2017| 9:30 - 18:30|
+Social Event |19:00 - 0:00|
 |Day 2 |22 Oct 2017 |9:30 - 18:00 |
-
 
 ---
 
@@ -22,7 +21,7 @@ _All Systems Go!_ tickets will become available to the public soon. All Registra
 
 **Dates for the different registration types TBA.**
 
-|CATEGORY |Early Registration |Standard Registration |Late Registration |
+|CATEGORY |Early Bird |Standard |Late |
 |---------------------------------------|:-----------------------:|:-------------------------:|:-------------------------:|
 |Community |€ 28 |€ 36 |€ 45 |
 |Supporter* |€ 150 |€ 180 |€ 210 |
