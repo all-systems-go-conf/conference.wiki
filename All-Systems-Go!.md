@@ -41,7 +41,7 @@ If you are interested in supporting this community event, please [click here](ht
 
 ### CFP
 **Important Dates**
-* _CFP Opens:_ 9 May 2017
+* _CFP Opens:_ 1 June 2017
 * _CFP Deadline:_ 3 Sept 2017
 * _Schedule posted online:_ 11 Sept 2017
 * _Slides Deadline:_ 25 Sept 2017
