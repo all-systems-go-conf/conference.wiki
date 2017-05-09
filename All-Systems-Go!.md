@@ -8,7 +8,7 @@ For more information about this event, please visit our [about page](https://git
 
 ### Conference Schedule
 |DESCRIPTION |DATE |TIME |
-|---------------------------------------|:-----------------------:|:------:|
+|--------|:---------:|:--------:|
 |Early-Registration Event _(Meetup at Kinvolk)_ |20 Oct 2017 | TBA |
 Day 1 <td rowspan='2'>21 Oct 2017| 9:30 - 18:30|
 Social Event |19:00 - 0:00|
