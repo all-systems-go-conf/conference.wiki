@@ -17,7 +17,9 @@ For more information about this event, please visit our [about page](https://git
 ---
 
 ### Tickets
-_All Systems Go!_ tickets will become available to the public soon. Dates for the different registration types TBA. All Registration fees are in Euros and includes tax.
+_All Systems Go!_ tickets will become available to the public soon. All Registration fees are in Euros and includes tax.
+
+**Dates for the different registration types TBA.**
 
 |CATEGORY |Early Registration |Standard Registration |Late Registration |
 |---------------------------------------|:-----------------------:|:-------------------------:|:-------------------------:|
