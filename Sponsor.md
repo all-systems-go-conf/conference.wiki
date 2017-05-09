@@ -21,15 +21,12 @@ All sponsorship funds raised will go towards conference organisation and other r
 * Full catering
 
 **Important dates**
-
-|DESCRIPTION | DATE|
-|---------------------------------------|:-----------------------:|
-|Early-bird registration Deadline | TBA 2017 |
-|Call for Participation (CFP) Deadline | 3 Sept 2017 |
-|Schedule posted online | 11 Sept 2017 |
-|Early-Registration event _(Meetup at Kinvolk)_| 20 Oct 2017 |
-|Conference Days | 21-22 Oct 2017 |
-|Social Event| 21 Oct 2017 |
+* _Early-bird registration Deadline:_ TBA 2017
+* _Call for Participation (CFP) Deadline:_ 3 Sept 2017
+* _Schedule posted online:_ 11 Sept 2017
+* _Early-Registration event (Meetup at Kinvolk):_ 20 Oct 2017
+* _Conference Days:_ 21-22 Oct 2017
+* _Social Event:_ 21 Oct 2017
 
 ## Sponsorship Levels
 					
