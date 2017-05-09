@@ -1,3 +1,6 @@
+---
+# All Systems Go!
+
 ### October 21 - 22, 2017  •  Venue TBD, Berlin, Germany
 
 _All Systems Go!_ is an open source community conference with the goal to provide a friendly gathering place for individuals and communities working on technologies at the foundation of modern Linux systems, specifically, low-level user-space technologies.
@@ -22,7 +25,7 @@ _All Systems Go!_ tickets will become available to the public soon. All Registra
 **Dates for the different registration types TBA.**
 
 |CATEGORY |Early Bird |Standard |Late |
-|---------------------------------------|:-----------------------:|:-------------------------:|:-------------------------:|
+|------|:------:|:------:|:------:|
 |Community |€ 28 |€ 36 |€ 45 |
 |Supporter* |€ 150 |€ 180 |€ 210 |
 
