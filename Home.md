@@ -24,7 +24,7 @@ _All Systems Go!_ tickets will become available to the public soon. All Registra
 
 **Dates for the different registration types TBA.**
 
-|CATEGORY |Early Bird |Standard |Late |
+|CATEGORY |Early Bird (6/1-7/31) | Standard (8/1-10/6) | Late (10/7-10/20)|
 |------|:------:|:------:|:------:|
 |Community |€ 28 |€ 36 |€ 45 |
 |Supporter* |€ 150 |€ 180 |€ 210 |
