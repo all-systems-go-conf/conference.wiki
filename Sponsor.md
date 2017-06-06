@@ -13,10 +13,10 @@ All sponsorship funds raised will go towards conference organisation and other r
 * Badges
 
 **Stretch goals**
-* More swag (shirts, bags, etc.)
 * Speaker gifts
 * Sponsor attendees needing financial support
 * Recording and live streaming
+* More swag (shirts, bags, etc.)
 * Drinks and catering for social event
 * Full catering
 
@@ -30,8 +30,8 @@ All sponsorship funds raised will go towards conference organisation and other r
 
 ## Sponsorship Levels
 					
-|     | Gold | Silver | Bronze |
-|---------------------------------------|:-----------------------:|:-----------------------:|-----------------------:|
+|     | Solar | Lunar | Terrestrial |
+|------------------------------|:-----------------------:|:-----------------------:|-----------------------:|
 |Logo & link on website| ✓| ✓| ✓|
 |Tweet announcing sponsorship | ✓ | ✓| ✓|
 |Mention in emails to attendees | ✓ | ✓| ✓ |
@@ -41,12 +41,12 @@ All sponsorship funds raised will go towards conference organisation and other r
 |Large logo on swag | ✓| |  |
 |Small logo on swag |  |✓|  |
 |Logo on front of badge   | ✓ | |  |
-|Logo on stage or beamer  | ✓ | |  |
-|Conference passes* 	| 8 |5 |3 |
-|**Sponsorship amount** (_VAT not included_) | **10,000 EUR**  | **6,000 EUR**  |   **2,500 EUR**|
+|Large logo on stage or beamer  | ✓ | |  |
+|Small logo on stage or beamer  | | ✓ |  |
+|Hacking space / lounge sponsorship | ✓ | | |
+|Conference passes* 	| 9 |6 |3 |
+|**Sponsorship amount** (_VAT not included_) | **9,000 EUR** | **6,000 EUR** | **2,500 EUR** |
 
 <dl>
-<dd>* Sponsors can allocate their passes at their own discretion. Any unallocated conference passes will be assigned to community members by the conference organiser.</dd>
+<dd>* Sponsors can allocate their passes at their own discretion. Any unallocated conference passes will be assigned to community members by the conference organiser. </dd>
 </dl>
-
-
