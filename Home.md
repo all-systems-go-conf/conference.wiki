@@ -1,11 +1,11 @@
 ---
 # All Systems Go!
 
-### October 21 - 22, 2017  •  Venue TBD, Berlin, Germany
+### October 21 - 22, 2017  •  Venue [Spreewerkstaetten](http://spreewerkstaetten.de/), Berlin, Germany
 
-_All Systems Go!_ is an open source community conference with the goal to provide a friendly gathering place for individuals and communities working on technologies at the foundation of modern Linux systems, specifically, low-level user-space technologies.
+_All Systems Go!_ is an open source community conference focused on the projects and technologies at the foundation of all modern Linux systems, specifically, low-level user-space technologies. Its goal is to provide a friendly and collaborative gathering place for individuals and communities working to push these technologies forward.
 
-_All Systems Go!_ is a 2-day event with 2-3 talks happening in parallel. Full presentations slots are 30-45 minutes in length and lightning talk slots are 5-10 minutes.
+_All Systems Go!_ is a 2-day event with 2-3 talks happening in parallel. Full presentation slots are 30-45 minutes in length and lightning talk slots are 5-10 minutes.
 
 For more information about this event, please visit our [about page](https://github.com/all-systems-go-conf/conference/wiki/About).
 
@@ -20,7 +20,7 @@ Social Event |19:00 - 0:00|
 ---
 
 ### Tickets
-_All Systems Go!_ tickets will become available to the public soon. All Registration fees are in Euros and includes tax.
+_All Systems Go!_ tickets are available. [Get yours now!](https://ti.to/all-systems-go/all-systems-go)
 
 **Dates for the different registration types TBA.**
 
@@ -29,29 +29,25 @@ _All Systems Go!_ tickets will become available to the public soon. All Registra
 |Community |€ 28 |€ 36 |€ 45 |
 |Supporter* |€ 150 |€ 180 |€ 210 |
 
-*_encouraged for company-sponsored attendees_
+*_encouraged for company-sponsored attendees_, _All Registration fees are in Euros and includes tax_
 
 ---
 
 ### Sponsors
-All sponsorship funds raised will go towards conference organisation and other related costs. Sponsorship funds will be the main means by which the conference is supported, allowing attendees fees to be kept low.
+Sponsorship funds will be the main means by which the conference is supported, allowing attendees fees to be kept low. All monies raised will go towards conference organisation and other related costs. What we can provide to attendees is directly based on the success of our fundraising efforts.
 
-If you are interested in supporting this community event, please find out more information in our [sponsorship document](https://github.com/all-systems-go-conf/conference/wiki/SPONSOR).
+If you are interested in supporting this community event, please find out more information in the [sponsorship prospectus](https://github.com/all-systems-go-conf/conference/raw/master/Documents/Sponsorship/Sponsorship%20Prospectus:%20All%20Systems%20Go!%202017.pdf).
 
 ---
 
 ### CFP
 **Important Dates**
-* _CFP Opens:_ 1 June 2017
+* _CFP Opens:_ 19 June 2017
 * _CFP Deadline:_ 3 Sept 2017
 * _Schedule posted online:_ 11 Sept 2017
-* _Slides Deadline:_ 25 Sept 2017
 
 If you are interested in participating by giving a talk at this conference, please visit our [CFP page](https://github.com/all-systems-go-conf/conference/wiki/CFP) for more information.
 
 ---
 
-
 ### If you have any questions about this event, please feel free to email: events@kinvolk.io.
-
-
