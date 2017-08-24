@@ -19,6 +19,12 @@ Social Event |19:00 - 0:00|
 
 ---
 
+### Code of Conduct
+
+The All systems Go! organizing team is dedicated to providing a harassment-free conference experience for everyone. Our [Code of Conduct](https://github.com/all-systems-go-conf/conference/wiki/Code-Of-Conduct) defines guidelines and procedures that all participants must follow to ensure this.
+
+---
+
 ### Tickets
 _All Systems Go!_ tickets are available. [Get yours now!](https://ti.to/all-systems-go/all-systems-go)
 
