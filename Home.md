@@ -26,8 +26,8 @@ _All Systems Go!_ tickets are available. [Get yours now!](https://ti.to/all-syst
 
 |CATEGORY |Early Bird (6/1-7/31) | Standard (8/1-9/30) | Late (10/1-10/20)|
 |------|:------:|:------:|:------:|
-|Community |€ 28 |€ 36 |€ 45 |
-|Supporter* |€ 150 |€ 180 |€ 210 |
+|Community |~~€28~~ |€36 |€45 |
+|Supporter* |~~€150~~ |€180 |€210 |
 
 *_encouraged for company-sponsored attendees_, _All Registration fees are in Euros and includes tax_
 
