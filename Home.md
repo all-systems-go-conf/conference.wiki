@@ -35,7 +35,7 @@ _All Systems Go!_ tickets are available. [Get yours now!](https://ti.to/all-syst
 |Community |~~€28~~ |€36 |€45 |
 |Supporter* |~~€150~~ |€180 |€210 |
 
-*_encouraged for company-sponsored attendees_, _All Registration fees are in Euros and includes tax_
+*_encouraged for company-sponsored attendees_, _All Registration fees are in Euros and include tax_
 
 ---
 
