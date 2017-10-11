@@ -28,7 +28,8 @@ If you are being harassed, notice that someone else is being harassed, or have a
 
 If the matter is especially urgent, please call/contact any of these individuals:
 
-_**TODO: Will be updated by end of September**_: at +49 00000000
+Alban Crequy | alban@kinvolk.io | +49 15 15 13 914 55
+Henrike Wissing | henrike.wissing@bisdn.de
 
 Conference staff will be happy to help participants contact venue security or local law enforcement, provide escorts, or otherwise assist those experiencing harassment to feel safe for the duration of the conference. We value your attendance.
 
