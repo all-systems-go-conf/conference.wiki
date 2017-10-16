@@ -122,7 +122,10 @@ Depending on the incident, the conference chair, or designate, may decide to mak
 
 If some attendees were angered by the incident, it is best to apologize to them that the incident occurred to begin with. If there are residual hard feelings, suggest to them to write an email to the conference chair or to the event coordinator. It will be dealt with accordingly.
 
-If at all possible, all reports should be made directly to _**TODO: Will be updated by end of September**_.
+If at all possible, all reports should be made directly to one of the following contacts.
+
+Alban Crequy  |  alban@kinvolk.io  |  +49 15 15 13 914 55 <br/>
+Henrike Wissing  |  henrike.wissing@bisdn.de  |  +49 151 72719680 <br/>
 
 ## License
 
