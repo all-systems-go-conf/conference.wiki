@@ -58,7 +58,10 @@ The staff is well informed on how to deal with the incident and how to further p
 
 **Note:** Incidents that violate the Code of Conduct are extremely damaging to the community, and they will not be tolerated. The silver lining is that, in many cases, these incidents present a chance for the offenders, and the community at large, to grow, learn, and become better. All Systems Go! staff requests that they be your first resource when reporting a All Systems Go!-related incident, so that they may enforce the Code of Conduct and take quick action toward a resolution.
 
-If at all possible, all reports should be made directly to _**TODO: Will be updated by end of September**_.
+If at all possible, all reports should be made directly to one of the following contacts.
+
+Alban Crequy  |  alban@kinvolk.io  |  +49 15 15 13 914 55 <br/>
+Henrike Wissing  |  henrike.wissing@bisdn.de  |  +49 151 72719680 <br/>
 
 ### Staff Procedure for Incident Handling
 
