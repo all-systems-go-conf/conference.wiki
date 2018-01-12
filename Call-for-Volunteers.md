@@ -4,10 +4,10 @@ We're looking for volunteers to help us with various conference tasks. Things li
 
 For your help, you'll get a free pass to the conference, access to the social events and a conference t-shirt.
 
-Please fill in [this form](https://docs.google.com/forms/d/12nwQs_C9c8PLvR4nUV6gfOTnN4a12QC9SlKd41g__M0/edit) to join the team!
+Please fill in {TODO: Add volunteer signup} to join the team!
 
-**When:** October 20-22<br/>
+**When:** TBD<br/>
 **Where:** Berlin
 
 **Website:** https://all-systems-go.io/<br/>
-**Tickets:** https://ti.to/all-systems-go/all-systems-go
+**Tickets:** TBD
