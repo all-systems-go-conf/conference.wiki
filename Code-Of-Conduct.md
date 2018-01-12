@@ -28,8 +28,7 @@ If you are being harassed, notice that someone else is being harassed, or have a
 
 If the matter is especially urgent, please call/contact any of these individuals:
 
-Alban Crequy  |  alban@kinvolk.io  |  +49 15 15 13 914 55 <br/>
-Henrike Wissing  |  henrike.wissing@bisdn.de  |  +49 151 72719680 <br/>
+TODO: Added contact people for 2018 a month before the event
 
 Conference staff will be happy to help participants contact venue security or local law enforcement, provide escorts, or otherwise assist those experiencing harassment to feel safe for the duration of the conference. We value your attendance.
 
@@ -60,8 +59,7 @@ The staff is well informed on how to deal with the incident and how to further p
 
 If at all possible, all reports should be made directly to one of the following contacts.
 
-Alban Crequy  |  alban@kinvolk.io  |  +49 15 15 13 914 55 <br/>
-Henrike Wissing  |  henrike.wissing@bisdn.de  |  +49 151 72719680 <br/>
+TODO: Added contact people for 2018 a month before the event
 
 ### Staff Procedure for Incident Handling
 
@@ -127,8 +125,7 @@ If some attendees were angered by the incident, it is best to apologize to them 
 
 If at all possible, all reports should be made directly to one of the following contacts.
 
-Alban Crequy  |  alban@kinvolk.io  |  +49 15 15 13 914 55 <br/>
-Henrike Wissing  |  henrike.wissing@bisdn.de  |  +49 151 72719680 <br/>
+TODO: Added contact people for 2018 a month before the event
 
 ## License
 
