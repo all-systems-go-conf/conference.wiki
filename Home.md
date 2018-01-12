@@ -22,7 +22,7 @@ The All systems Go! organizing team is dedicated to providing a harassment-free 
 ---
 
 ### Tickets
-_All Systems Go!_ tickets are available. [Get yours now!](https://ti.to/all-systems-go/all-systems-go)
+_All Systems Go!_ 2018 tickets are not yet available.
 
 **Dates for the different registration types TBA.**
 
